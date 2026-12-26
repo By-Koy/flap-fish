@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://wnsxjc1smax4"]
 
 [ext_resource type="Script" uid="uid://cyi73mweyakpo" path="res://scenes/coral.gd" id="1_6g6hn"]
-[ext_resource type="Texture2D" uid="uid://ccf5ehhhgsp2n" path="res://icon.svg" id="1_qqx7l"]
+[ext_resource type="Texture2D" uid="uid://cjetgf3diaibd" path="res://Assets/coral.png" id="2_qqx7l"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vgvhj"]
-size = Vector2(64, 400)
+size = Vector2(64, 382)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j027b"]
 size = Vector2(10, 200)
@@ -16,22 +16,21 @@ script = ExtResource("1_6g6hn")
 position = Vector2(0, -310)
 
 [node name="Icon" type="Sprite2D" parent="TopCoral" unique_id=1258291778]
-scale = Vector2(0.56, 3.3199997)
-texture = ExtResource("1_qqx7l")
+texture = ExtResource("2_qqx7l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopCoral" unique_id=1538031828]
-position = Vector2(-0.5, -1)
+position = Vector2(-0.5, -10.5)
 shape = SubResource("RectangleShape2D_vgvhj")
 
 [node name="BottomCoral" type="StaticBody2D" parent="." unique_id=832108290]
 position = Vector2(0, 310)
+rotation = 3.1415927
 
 [node name="Icon" type="Sprite2D" parent="BottomCoral" unique_id=552134557]
-scale = Vector2(0.56, 3.3199997)
-texture = ExtResource("1_qqx7l")
+texture = ExtResource("2_qqx7l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BottomCoral" unique_id=232285165]
-position = Vector2(-0.5, -1)
+position = Vector2(-0.5, -12)
 shape = SubResource("RectangleShape2D_vgvhj")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=896039100]

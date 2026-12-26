@@ -1,22 +1,23 @@
 [gd_scene format=3 uid="uid://b4k2jgbpj4fad"]
 
 [ext_resource type="Script" uid="uid://m66gsn4edd4o" path="res://character_body_2d.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://ccf5ehhhgsp2n" path="res://icon.svg" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://cejeuhs2dbhd4" path="res://Assets/fishey.png" id="2_g2els"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_vgvhj"]
-radius = 55.00909
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6g6hn"]
+radius = 13.0
+height = 76.0
 
 [node name="Node2D" type="CharacterBody2D" unique_id=33637179]
 script = ExtResource("1_g2els")
 
 [node name="Icon" type="Sprite2D" parent="." unique_id=1702605351]
 position = Vector2(-0.75, -0.75)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("2_qhqgy")
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=879270185]
-scale = Vector2(0.75, 0.75)
-shape = SubResource("CircleShape2D_vgvhj")
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_6g6hn")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=781356940]
 scale = Vector2(0.75, 0.75)
